@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3eb">
+  <title>Tra le pagine — Storie illustrate</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="catalogo.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Tra le pagine, torna alla libreria">
+      <span class="brand-mark" aria-hidden="true">✳</span>
+      <span>tra le pagine<small>STORIE DA SFOGLIARE</small></span>
+    </a>
+    <a class="header-link" href="#libreria">La libreria <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section id="home">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot"></span> UN PICCOLO MONDO DI STORIE</p>
+          <h1>Le storie più belle<br>iniziano <em>qui.</em></h1>
+          <p class="hero-description">Un posto tranquillo dove perdersi tra avventure illustrate, una pagina alla volta.</p>
+          <a class="hero-link" href="#libreria">Esplora la libreria <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-image"></div>
+          <span class="hero-stamp">FATTO DI<br>MERAVIGLIA <b>✳</b></span>
+          <span class="hero-caption">PICCOLE AVVENTURE, GRANDI MONDI</span>
+        </div>
+      </div>
+      <section class="library" id="libreria" aria-labelledby="library-title">
+        <div class="section-heading">
+          <div><p class="eyebrow">LA TUA COLLEZIONE <span class="accent">✳</span></p><h2 id="library-title">Scegli una storia</h2></div>
+          <p id="story-count" class="story-count"></p>
+        </div>
+        <div id="story-grid" class="story-grid"></div>
+        <p id="empty-library" class="empty" hidden>La libreria è ancora vuota. Aggiungi una storia per iniziare.</p>
+      </section>
+    </section>
+
+    <section id="reader" class="reader" hidden aria-labelledby="reader-title">
+      <div class="reader-top">
+        <a href="#libreria" class="back-link">← <span>Torna alla libreria</span></a>
+        <span class="reader-label">UN'AVVENTURA ILLUSTRATA <span aria-hidden="true">✳</span></span>
+      </div>
+      <div class="reader-layout">
+        <div class="reading-area">
+          <div class="reader-heading"><p class="eyebrow">ORA STAI LEGGENDO</p><h1 id="reader-title"></h1></div>
+          <div class="book-stage">
+            <div class="book-page" id="book-page">
+              <img id="page-image" alt="">
+              <p id="image-error" class="image-error" hidden>Impossibile caricare questa pagina. Verifica che il file dell'immagine esista.</p>
+            </div>
+          </div>
+          <div class="reader-controls" aria-label="Navigazione delle pagine">
+            <button type="button" id="previous" class="page-button"><span aria-hidden="true">←</span> <span>Precedente</span></button>
+            <div class="page-indicator"><span id="page-count" aria-live="polite"></span><div class="progress"><span id="progress-fill"></span></div></div>
+            <button type="button" id="next" class="page-button"><span>Successiva</span> <span aria-hidden="true">→</span></button>
+          </div>
+          <p class="keyboard-hint">Puoi sfogliare anche con le frecce della tastiera <span aria-hidden="true">← →</span></p>
+        </div>
+        <aside class="other-stories" aria-labelledby="other-title">
+          <p class="eyebrow">CONTINUA A SOGNARE</p>
+          <h2 id="other-title">Altre storie</h2>
+          <p class="aside-description">C'è sempre una nuova avventura che ti aspetta.</p>
+          <nav id="other-list" aria-label="Altre storie"></nav>
+          <p id="no-other-stories" class="aside-empty" hidden>Nuove storie arriveranno presto.</p>
+          <div class="aside-decoration" aria-hidden="true">✳<span>Ogni pagina<br>è un nuovo inizio.</span></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer><span>✳ &nbsp; tra le pagine</span><span>STORIE DA CUSTODIRE, PAGINA DOPO PAGINA</span></footer>
+</body>
+</html>
