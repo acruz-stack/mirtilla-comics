@@ -13,5 +13,21 @@ window.STORY_CATALOG = [
       "generated-image-4d6d186a079a.png",
       "generated-image-2c4f605ad9be.png"
     ]
+  },
+  {
+    "id": "i-rotoli-d-ebano",
+    "title": "I Rotoli d'Ebano",
+    "pages": [
+      "pagina-01.png",
+      "pagina-02.png",
+      "pagina-03.png",
+      "pagina-04.png",
+      "pagina-05.png",
+      "pagina-06.png",
+      "pagina-07.png",
+      "pagina-08.png",
+      "pagina-09.png",
+      "pagina-10.png"
+    ]
   }
 ];
